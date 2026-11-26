@@ -9,8 +9,6 @@
 /build/
 
 # local environment
-.env
-.env.*
 !.env.example
 
 # tooling
@@ -18,3 +16,4 @@
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
+config.bat
